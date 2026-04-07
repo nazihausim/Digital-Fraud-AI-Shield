@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Fraud AI Shield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="particles"></div>
+
+<header>
+    <h1 class="title">Digital Fraud AI Shield</h1>
+    <p class="tagline">Kesan Scam. Lindungi Harta.</p>
+</header>
+
+<div class="card">
+    <p>📩 Tampal mesej mencurigakan:</p>
+    <textarea id="message" placeholder="Masukkan mesej di sini..."></textarea>
+
+    <button onclick="scan()">🔍 Imbas dengan AI</button>
+
+    <div class="progress">
+        <div id="bar" class="bar"></div>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <div class="history" id="history">
+        <strong>Sejarah:</strong>
+    </div>
+
+    <div class="stats">
+        Jumlah: <span id="total">0</span> |
+        Risiko Tinggi: <span id="high">0</span>
+    </div>
+</div>
+
+<div class="floating" onclick="alert('Kekal Selamat 🔐')">🛡</div>
+
+<script src="script.js"></script>
+</body>
+</html>
